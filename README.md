@@ -1,10 +1,28 @@
-- 👋 Hi, I’m @DevAndrewJ or just call me Jeff
-- 👀 I’m interested in Front-end web development and Game development...
-- 🌱 I’m currently learning JavaScript and React...
-- 💞️ I’m looking to collaborate on whatever project that give me profesional experience with front-end web developmen...
-- 📫 How to reach me contact me on my email ingjeffreyssuarez@gmail.com...
+# 🗺️ Hunter card: Andrew Suárez
 
-<!---
-DevAndrewJ/DevAndrewJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+> *Some people hunt monsters. I hunt the reason people stop playing.*
+
+| | |
+|---|---|
+| **Class** | Product Analyst |
+| **Previous classes** | Data Analyst, UI/UX Designer, BI Specialist, Product Manager |
+| **Main weapon** | 🔨 Hammer in the game, Power BI and SQL at work |
+| **Support items** | DAX, Figma, Claude |
+| **Base camp** | Dominican Republic 🇩🇴 |
+
+## 📜 Current quest
+**Monster Hunter companion app** *(in design)*
+Pick a monster, see what works best against it, and plan the hunt.
+
+## 🏆 Completed quests
+- **The slow report:** cut a daily sales report from 1–3 hours to about 15 minutes.
+- **[Axie Energy Counter](https://github.com/DevAndrewJ/Axie-energy-Counter):** tracks your opponent's energy, turn by turn.
+- **[PvU Clock](https://github.com/DevAndrewJ/PvU-Clock):** shows which Plants vs. Undead group is active.
+
+## 🧭 How I hunt
+1. Find the real problem.
+2. Learn what the player needs.
+3. Design the solution, then build it with AI.
+4. Test it, learn and try again.
+
+**Join my party:** [LinkedIn](https://www.linkedin.com/in/jandrewsuarez)
