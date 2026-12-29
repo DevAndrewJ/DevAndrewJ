@@ -4,8 +4,9 @@
 
 | | |
 |---|---|
-| **Class** | Product Analyst |
-| **Previous classes** | Data Analyst, UI/UX Designer, BI Specialist, Product Manager |
+| **Class** | Product Manager with an analyst's mind |
+| **Previous classes** | Data Analyst, UI/UX Designer, BI Specialist |
+| **First weapon** | Excel with Power Pivot |
 | **Main weapon** | 🔨 Hammer in the game, Power BI and SQL at work |
 | **Support items** | DAX, Figma, Claude |
 | **Base camp** | Dominican Republic 🇩🇴 |
