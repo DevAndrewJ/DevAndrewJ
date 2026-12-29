@@ -12,7 +12,8 @@
 | **Base camp** | Dominican Republic 🇩🇴 |
 
 ## 📜 Current quest
-**Monster Hunter companion app** *(in design)*
+**The Perfect Hunter**, a Monster Hunter companion app *(in development)*
+
 Pick a monster, see what works best against it, and plan the hunt.
 
 ## 🏆 Completed quests
